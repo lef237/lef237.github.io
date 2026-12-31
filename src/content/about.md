@@ -74,9 +74,9 @@ Godotを使ったゲーム開発もしています。最近は3Dグラフィッ�
   - 実際にブラウザ上で動かせます。GitHub PagesやCloudflare等にデプロイも可能です
   - [Demo](https://three-rb.pages.dev/)
 - 🌿 [gst](https://github.com/lef237/gst)
-  - Goで作った読み取り専用のTUIツールです。Gitの状態をひと目で確認でき、パッチ用のdiffもコピーできます
-  - Google Cloudの公式ドキュメントで、Assured OSS PremiumがサポートするGoパッケージの一覧に掲載されました
-  - [紹介記事](https://lef237.hatenablog.com/entry/2026/06/05/132604) [掲載時の記事](https://lef237.hatenablog.com/entry/2026/12/24/202356) [Google Cloud公式一覧](https://docs.cloud.google.com/security-command-center/docs/aoss-supported-packages-go-premium?hl=en#:~:text=github.com%2Flef237%2Fgst)
+  - Gitの状態がひと目でわかる、Go製の読み取り専用TUIです
+  - Google Cloudの公式ドキュメントに、Assured OSS Premiumの対応パッケージとして掲載されました
+  - [紹介記事](https://lef237.hatenablog.com/entry/2026/06/05/132604) [Google Cloudでの掲載](https://lef237.hatenablog.com/entry/2026/12/24/202356)
 - 📊 [costsee](https://github.com/lef237/costsee)
   - Coding Agent 3種類（Codex, Claude, OpenCode）の利用制限をまとめて確認できるツールです
   - ターミナルに表示できて、自動で使用量が更新されるため便利です
