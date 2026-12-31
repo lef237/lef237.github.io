@@ -17,11 +17,6 @@ Web開発全般が得意です。バックエンド、フロントエンドの�
 
 Godotを使ったゲーム開発もしています。最近は3Dグラフィックスに興味があります。
 
-## Award
-
-- shadcn/uiに関する発表が、2025年に最も閲覧されたスライドの一つに選ばれました
-  - [Speaker Deck Blog](https://blog.speakerdeck.com/2025s-most-viewed-speaker-deck-presentations/) / [X](https://x.com/speakerdeck/status/2005438868351590696?s=20)
-
 ## Software
 
 開発したアプリ・ライブラリを紹介します。公開中の作品から一部を抜粋しています。
@@ -138,6 +133,11 @@ OSS活動の一部を抜粋して並べています。
 - JIS keyboard support in Omarchy
   - Omarchy Tokyo Nightで登壇しました
   - [Speaker Deck](https://speakerdeck.com/lef237/jis-keyboard-support-in-omarchy) / [connpass](https://omarchy-tokyo.connpass.com/event/407638/)
+
+## Award
+
+- shadcn/uiに関する発表が、2025年に最も閲覧されたスライドの一つに選ばれました
+  - [Speaker Deck Blog](https://blog.speakerdeck.com/2025s-most-viewed-speaker-deck-presentations/) / [X](https://x.com/speakerdeck/status/2005438868351590696?s=20)
 
 ## Magazine
 
